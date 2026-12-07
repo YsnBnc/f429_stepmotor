@@ -1,0 +1,32 @@
+# Build outputs (Debug, Release, etc.)
+Debug/
+Release/
+**/Debug/
+**/Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.srec
+*.su
+*.o
+*.d
+
+# STM32CubeIDE / Eclipse metadata
+.metadata/
+.settings/
+.cproject
+.project
+.mxproject
+*.launch
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*~
+*.tmp
+*.bak
+*.swp
+*.orig
+
